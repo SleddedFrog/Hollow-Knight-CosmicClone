@@ -40,9 +40,13 @@ dotnet build
 
 The build copies the mod into `hollow_knight_Data/Managed/Mods/CosmicClone/` when the game assemblies are found.
 
-## Install with Lumafly
+## Manually install with Lumafly
 
 Download `CosmicClone-v1.0.0.zip` from the [GitHub Releases](../../releases) page. The archive contains `CosmicClone.dll` for Lumafly's manual installer. Install the Modding API through Lumafly first if it is not already installed.
+
+## Install with Lumafly
+
+Search up: “CosmicClone” under the mods tab of lumafly and press install. After that, the mod will be installed and you will be ready to play it!
 
 ### Windows
 
