@@ -6,7 +6,7 @@ This repository is a small C# class library for the CosmicClone Hollow Knight mo
 
 ## Build and Install
 
-Run `dotnet build -p:HollowKnightRefs="/path/to/hollow_knight_Data/Managed"` from the repository root. The project targets .NET Framework 4.7.2 and uses `Microsoft.NETFramework.ReferenceAssemblies` for Linux builds. It references game assemblies from the `HollowKnightRefs` property and copies `CosmicClone.dll` into the game's `Mods/CosmicClone` directory when that managed folder is available. You can also set the `HOLLOW_KNIGHT_MANAGED` environment variable.
+Run `dotnet build -p:HollowKnightRefs="/path/to/hollow_knight_Data/Managed"` from the repository root. The project targets .NET Framework 4.7.2 and uses `Microsoft.NETFramework.ReferenceAssemblies` for Linux builds. It references game assemblies from the `HollowKnightRefs` property and copies `CosmicClone.dll` into the game's `Mods/CosmicClone` directory when that managed folder is available. You can also set the `HOLLOW_KNIGHT_MANAGED` environment variable. Windows PowerShell users can pass the Steam Managed folder as `-p:HollowKnightRefs="C:\Program Files (x86)\Steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed"`.
 
 ## Style and Changes
 
