@@ -29,7 +29,7 @@
     <Reference Include="MMHOOK_Assembly-CSharp" Condition="Exists('$(HollowKnightRefs)/MMHOOK_Assembly-CSharp.dll')"><HintPath>$(HollowKnightRefs)/MMHOOK_Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
   </ItemGroup>
 
-  <Target Name="CopyMod" AfterTargets="PostBuildEvent" Condition="Exists('$(HollowKnightRefs)/Assembly-CSharp.dll')">
+  <Target Name="CopyMod" AfterTargets="PostBuildEvent" Condition="'$(CopyModToGame)' != 'false' and Exists('$(HollowKnightRefs)/Assembly-CSharp.dll')">
     <MakeDir Directories="$(HollowKnightRefs)/Mods/CosmicClone" />
     <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(HollowKnightRefs)/Mods/CosmicClone" />
   </Target>

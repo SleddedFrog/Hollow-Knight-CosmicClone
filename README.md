@@ -32,9 +32,27 @@ dotnet build
 
 The build copies the mod into `hollow_knight_Data/Managed/Mods/CosmicClone/` when the game assemblies are found.
 
-## Install
+## Install with Lumafly
 
-Copy `CosmicClone.dll` from the build output to `hollow_knight_Data/Managed/Mods/CosmicClone/`, then restart the game so Lumafly loads it.
+Download `CosmicClone-v1.0.0.zip` from the [GitHub Releases](../../releases) page. The archive contains `CosmicClone.dll` for Lumafly's manual installer. Install the Modding API through Lumafly first if it is not already installed.
+
+### Windows
+
+1. Open Lumafly and select your Hollow Knight installation.
+2. Choose **Manually Install** (or **Install Mod Manually**) and select the downloaded ZIP.
+3. Make sure CosmicClone is enabled, then launch Hollow Knight.
+
+If Lumafly cannot write to a Steam folder under `Program Files`, close it and reopen it with **Run as administrator**.
+
+### Linux
+
+1. Open Lumafly and select your Hollow Knight Steam installation.
+2. Choose **Manually Install** (or **Install Mod Manually**) and select the downloaded ZIP.
+3. Make sure CosmicClone is enabled, then launch Hollow Knight.
+
+Run Lumafly as your normal user. If it cannot write to the game folder, check that your Steam library is owned by your user instead of running Lumafly with `sudo`.
+
+Lumafly's [manual installation feature](https://github.com/TheMulhima/Lumafly) accepts mod DLL/ZIP packages. As a fallback, extract the archive and copy `CosmicClone.dll` into `hollow_knight_Data/Managed/Mods/CosmicClone/` yourself.
 
 ## License
 
