@@ -3,7 +3,7 @@
 **Version:** v1.0.0  
 **Game version:** Hollow Knight 1.5.78.11833
 
-CosmicClone creates up to five shadow copies that replay the Knight's movement, facing, animation, nail attacks, and spells with configurable delays. Clones can damage enemies, harm or be pogoed by the player, and produce shadow audio and particle effects. The in-game menu controls clone count, spawn delay, spacing, damage, color, and whether the mod is enabled.
+CosmicClone is a mod for Team Cherry's Hollow Knight that creates up to five shadow copies that replay the Knight's movement, facing, animation, nail attacks, and spells with configurable delays. Clones can damage enemies, harm or be pogoed by the player, and produce shadow audio and particle effects. The in-game menu controls clone count, spawn delay, spacing, damage, color, and whether the mod is enabled.
 
 ## Build on Linux
 
